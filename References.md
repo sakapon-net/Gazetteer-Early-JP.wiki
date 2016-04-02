@@ -6,9 +6,10 @@
 * [和名類聚抄 20巻. [3]](http://dl.ndl.go.jp/info:ndljp/pid/2544218)
 
 ### 言語
+* [日本語の音韻](https://ja.wikipedia.org/wiki/Category:%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E9%9F%B3%E9%9F%BB)
 * [仮名 (文字)](https://ja.wikipedia.org/wiki/%E4%BB%AE%E5%90%8D_(%E6%96%87%E5%AD%97))
-* [万葉仮名](https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E4%BB%AE%E5%90%8D)
-* [変体仮名](https://ja.wikipedia.org/wiki/%E5%A4%89%E4%BD%93%E4%BB%AE%E5%90%8D)
+  * [万葉仮名](https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E4%BB%AE%E5%90%8D)
+  * [変体仮名](https://ja.wikipedia.org/wiki/%E5%A4%89%E4%BD%93%E4%BB%AE%E5%90%8D)
 
 ### 辞典
 * [Wiktionary](https://ja.wiktionary.org/)
