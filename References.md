@@ -5,4 +5,5 @@
 
 ## 辞典
 * [Wiktionary](https://ja.wiktionary.org/)
+* [文字拡大](http://moji.tekkai.com/)
 * [漢字辞典オンライン](http://kanji.jitenon.jp/)
