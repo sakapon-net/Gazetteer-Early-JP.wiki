@@ -11,7 +11,7 @@
 * [仮名 (文字)](https://ja.wikipedia.org/wiki/%E4%BB%AE%E5%90%8D_(%E6%96%87%E5%AD%97))
   * [万葉仮名](https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E4%BB%AE%E5%90%8D)
   * [変体仮名](https://ja.wikipedia.org/wiki/%E5%A4%89%E4%BD%93%E4%BB%AE%E5%90%8D)
-* [歴史的仮名遣い教室](http://www5a.biglobe.ne.jp/accent/kana/kana.htm)
+* [歴史的仮名遣ひ教室](http://www5a.biglobe.ne.jp/accent/kana/kana.htm)
 
 ### 辞典
 * [Wiktionary](https://ja.wiktionary.org/)
