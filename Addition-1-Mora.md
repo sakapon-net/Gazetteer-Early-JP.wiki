@@ -32,4 +32,5 @@
 ちなみに、「木」「湯」は一拍名詞三類である。
 
 ### 参考資料
-[類 (アクセント)](https://ja.wikipedia.org/wiki/%E9%A1%9E_(%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88))
+- [類 (アクセント)](https://ja.wikipedia.org/wiki/%E9%A1%9E_(%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88))
+- [諸国郡郷名著好字令](http://dic.nicovideo.jp/id/4646591)
