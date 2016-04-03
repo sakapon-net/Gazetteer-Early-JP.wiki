@@ -17,4 +17,4 @@
 * [漢字辞典オンライン](http://kanji.jitenon.jp/)
 
 ### 地名集
-* [地名集日本（Gazetteer of Japan)](http://www.gsi.go.jp/kihonjohochousa/gazetteer.html)
+* [地名集日本 (Gazetteer of Japan)](http://www.gsi.go.jp/kihonjohochousa/gazetteer.html)
