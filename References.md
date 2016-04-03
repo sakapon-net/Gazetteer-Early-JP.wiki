@@ -15,3 +15,6 @@
 * [Wiktionary](https://ja.wiktionary.org/)
 * [文字拡大](http://moji.tekkai.com/)
 * [漢字辞典オンライン](http://kanji.jitenon.jp/)
+
+### 地名集
+* [地名集日本（Gazetteer of Japan)](http://www.gsi.go.jp/kihonjohochousa/gazetteer.html)
