@@ -39,3 +39,9 @@ b, p, m の直前の撥音には、m を用いる。
  - Tōta-ōmi
 - 下総 (しもつふさ)
  - Shimotsu-fusa
+
+ハイフンを用いない例:
+- 西生 (にしなり)
+ - Nishinari
+- 苫東 (とまひんがし)
+ - Tomahingashi
