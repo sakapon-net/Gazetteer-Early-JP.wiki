@@ -26,3 +26,14 @@ b, p, m の直前の撥音には、m を用いる。
  - Hambu
 - 三潴 (みんま)
  - Mimma
+
+### 複数の単語からなる地名
+単語間の融合度が低い場合、ハイフンを用いる。
+- 葛上 (かつらぎのかみ)
+ - Katsuragi-no-kami
+- 豊前 (とよくにのみちのくち)
+ - Toyokuni-no-michi-no-kuchi
+- 遠江 (とおたおうみ)
+ - Tōta-ōmi
+- 下総 (しもつふさ)
+ - Shimotsu-fusa
