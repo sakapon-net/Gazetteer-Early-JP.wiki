@@ -33,6 +33,8 @@ b, p, m の直前の撥音には、m を用いる。
  - Katsuragi-no-kami
 - 豊前 (とよくにのみちのくち)
  - Toyokuni-no-michi-no-kuchi
+- 陸奥 (みちのおく)
+ - Michi-no-oku
 - 遠江 (とおたおうみ)
  - Tōta-ōmi
 - 下総 (しもつふさ)
