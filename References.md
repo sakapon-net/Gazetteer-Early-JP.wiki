@@ -4,6 +4,7 @@
 * [和名類聚抄](https://ja.wikipedia.org/wiki/%E5%92%8C%E5%90%8D%E9%A1%9E%E8%81%9A%E6%8A%84)
 * [倭名類聚鈔 20巻. [2]](http://dl.ndl.go.jp/info:ndljp/pid/2574200)
 * [和名類聚抄 20巻. [3]](http://dl.ndl.go.jp/info:ndljp/pid/2544218)
+* [古事類苑データベース](http://base1.nijl.ac.jp/~kojiruien/)
 
 ### 言語
 * [仮名遣い](https://ja.wikipedia.org/wiki/Category:%E4%BB%AE%E5%90%8D%E9%81%A3%E3%81%84)
